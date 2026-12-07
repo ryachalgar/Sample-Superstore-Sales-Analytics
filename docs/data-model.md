@@ -198,9 +198,4 @@ Profit Margin = DIVIDE([Total Profit], [Total Sales], 0)
 
 Format Profit Margin as a percentage. For return counts, count distinct orders from the order-level returns fact or use the shared order dimension; do not sum a repeated order-level flag across sales lines.
 
-## Implementation notes
 
-- Keep staging queries such as `stg_Orders`, `stg_People`, and `stg_Returns` separate from model tables; disable load for staging queries when they are only transformation inputs.
-- Load the fact and dimension queries into the model.
-- Use clear names consistently: `Fact...`, `Dim...`, and business-readable measure names.
-- Validate totals against the source using matching filters, date roles, and grain before publishing the report.
