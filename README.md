@@ -75,8 +75,6 @@ Dimension tables filter the sales fact through one-to-many relationships. Return
 ```text
 sample-superstore-analytics/
 ├── README.md
-├── sql/
-│   └── analysis.sql
 ├── powerbi/
 │   └── sample-superstore-dashboard.pbix
 ├── screenshots/
